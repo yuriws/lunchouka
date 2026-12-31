@@ -1,0 +1,1 @@
+《论抽卡，我从来没输过》｜普通改写：读 [V2.3 入口](https://github.com/yuriws/yuri-skill/blob/a681d4dc63ffdd9e677a596998540a6e597579a3/SKILL.md) 和 [执行记忆](https://github.com/yuriws/yuri-skill/blob/a681d4dc63ffdd9e677a596998540a6e597579a3/references/execution-memory.md)，核 [决策与采用版本](./feasibility.md) → [设定](./GLOSSARY.md) → [规则](./RULES.md)；从 [底本与接续](./原著核查与待确认.md#接续) 找有效卷、最近批注、实读停点与下一原章，按当次授权接改。

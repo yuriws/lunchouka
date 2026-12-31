@@ -1,0 +1,11 @@
+# 本地底本、临时文件和打包产物
+*.txt
+*.epub
+*.zip
+*.rar
+*.7z
+*.bak
+*.tmp
+/source/
+/work/
+.env*
